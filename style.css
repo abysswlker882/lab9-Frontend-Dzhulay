@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 25px 30px;
+    width: 100%;
+    max-width: 620px;
+    gap: 20px;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.score {
+    background-color: #00a8f3;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.2rem;
+    width: 120px;
+    padding: 6px 0;
+    text-align: center;
+}
+
+.card {
+    width: 110px;
+    height: 150px;
+    border: 2px solid #333333;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#generate-btn {
+    background-color: #00e600;
+    color: #000000;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 28px;
+    border: 1px solid #00b300;
+    cursor: pointer;
+}
+
+#result {
+    font-weight: bold;
+    min-height: 20px;
+    text-align: center;
+}
+
+@media (max-width: 560px) {
+    .container {
+        flex-direction: column;
+    }
+
+    #generate-btn {
+        width: 100%;
+    }
+}
